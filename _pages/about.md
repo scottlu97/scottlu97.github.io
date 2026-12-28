@@ -28,7 +28,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a 4th year PhD candidate in economics at Brown University. My primary research examines the impact of urban regulation on housing supply and transportation. In addition, I am broadly interested in questions about applied econometrics, labor economics, and industrial organization.
+I am a 5th year PhD candidate in economics at Brown University. My primary research examines the impact of urban regulation on housing supply and transportation. In addition, I am broadly interested in questions about applied econometrics, labor economics, and industrial organization.
  <!-- applying causal inference and applied econometric techniques to answer questions in urban and labor economics. -->
 
 Previously, I worked as a Senior Research Assistant at the Federal Reserve Board in Washington, D.C., in the Trade and Quantitative Studies section.

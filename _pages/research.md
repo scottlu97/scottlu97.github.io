@@ -17,5 +17,6 @@ nav_order: 6
 ## Work in Progress
 
 <div class="publications" style="margin-top: 1rem;">
+{% bibliography --group_by none --query @*[key=lu2026JMP]* %}
 {% bibliography --group_by none --query @*[key=lu2026valueofvisaholders]* %}
 </div>
